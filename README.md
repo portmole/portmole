@@ -121,6 +121,14 @@ If you are not signed in, `tunnel_create` returns the sign-in link for the
 agent to show you. A second port of the same project gets the port in its
 name (`my-shop-8000-<you>`). Tunnels close when the agent session ends.
 
+## The free plan and premium
+
+The free plan allows 5 tunnels at a time, 600 requests a minute per visitor
+and tunnel, 5 GB of data a day and sessions of 120 minutes;
+[the docs](https://portmole.com/docs#limits) list every limit. Premium
+removes the tunnel, data and session limits; write to hello@portmole.com
+to get it.
+
 ## How it works
 
 The client opens one outbound connection to the server and multiplexes it with

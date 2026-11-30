@@ -167,10 +167,13 @@ are also easy to guess, so anything that must stay private needs one.
 
 ## Limits of the free plan
 
-- 2 tunnels at a time
-- 120 requests a minute per visitor and tunnel
+- 5 tunnels at a time
+- 600 requests a minute per visitor and tunnel
 - 5 GB of data a day
 - sessions of 120 minutes
+
+Premium removes the tunnel, data and session limits; write to
+hello@portmole.com to get it.
 
 A tunnel is for development and demos, not for hosting a production site.
 It carries http and WebSocket; it does not carry a database port or SSH.
