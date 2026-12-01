@@ -172,8 +172,8 @@ are also easy to guess, so anything that must stay private needs one.
 - 5 GB of data a day
 - sessions of 120 minutes
 
-Premium removes the tunnel, data and session limits; write to
-hello@portmole.com to get it.
+For an account without the tunnel, data and session limits, write to
+hello@portmole.com.
 
 A tunnel is for development and demos, not for hosting a production site.
 It carries http and WebSocket; it does not carry a database port or SSH.
