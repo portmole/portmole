@@ -170,7 +170,7 @@ are also easy to guess, so anything that must stay private needs one.
 - 5 tunnels at a time
 - 600 requests a minute per visitor and tunnel
 - 5 GB of data a day
-- sessions of 120 minutes
+- sessions of 24 hours
 
 For an account without the tunnel, data and session limits, write to
 hello@portmole.com.

@@ -124,7 +124,7 @@ name (`my-shop-8000-<you>`). Tunnels close when the agent session ends.
 ## The free plan
 
 The free plan allows 5 tunnels at a time, 600 requests a minute per visitor
-and tunnel, 5 GB of data a day and sessions of 120 minutes;
+and tunnel, 5 GB of data a day and sessions of 24 hours;
 [the docs](https://portmole.com/docs#limits) list every limit. For an
 account without the tunnel, data and session limits, write to
 hello@portmole.com.
